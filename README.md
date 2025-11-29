@@ -35,12 +35,6 @@ real value to businesses.
 
 
 
-
-
-
-
-
-
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=Karthiksaran-001&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=Karthiksaran-001&theme=dark&hide_border=false)<br/>
